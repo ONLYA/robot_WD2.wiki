@@ -11,6 +11,8 @@ In the video above, you can find that there are several functions for the jumper
 * Middle-Man network
 * Robot arms
 * Automatic recognizing the 3D position
+
 There are more functions that it has:
 * Items dropping (unlikely to be considered this time!)
 * Broadcasting some sound (Maybe included)
+
